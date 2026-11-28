@@ -1,0 +1,156 @@
+<!doctype html><html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Hold styr på certifikater og planlæg fornyelser."><title>Certifikatoverblik · MT3100T</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--ink:#132c29;--muted:#526664;--line:#dce6e1;--green:#116451;--bg:#f1f5f2}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px 'DM Sans',system-ui,sans-serif}h1,h2,p{margin:0}h1,h2,.num,.brand{font-family:Manrope,system-ui,sans-serif}button,input,select,textarea{font:inherit}button,select{cursor:pointer}button{padding:10px 15px;border:1px solid var(--line);border-radius:9px;background:white;color:var(--ink);font-weight:700}button:hover{border-color:var(--green);box-shadow:0 2px 8px #193d2720}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #28a88c;outline-offset:2px}.primary{background:var(--green);border-color:var(--green);color:white}.shell{width:min(1250px,calc(100% - 64px));margin:auto}header{background:white;border-bottom:1px solid var(--line)}header .shell,footer,.registerhead,.tools,.dialoghead,.actions{display:flex;justify-content:space-between;align-items:center;gap:12px}header .shell{min-height:76px}.brand{font-weight:800;font-size:20px;display:flex;align-items:center;gap:12px}.logo,.ico{display:grid;place-items:center;width:40px;height:40px;border-radius:11px;background:#dff3e9;color:var(--green)}.logo{background:#125b4c;color:#fff}svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.hero{margin:28px 0 22px;padding:34px 36px;background:radial-gradient(ellipse at 85% 120%,#25795c 0%,transparent 56%),#123831;color:white;border-radius:20px;position:relative;overflow:hidden}.hero h1{font-size:clamp(30px,4vw,48px);letter-spacing:-.05em;line-height:1.13;margin:12px 0}.hero p{color:#d5eae1;max-width:510px}.kicker{font-size:13px;font-weight:800;letter-spacing:.15em;color:#a9e1c8}.art{position:absolute;right:24px;top:-85px;width:350px;height:350px;border:1px solid #adedd34c;border-radius:50%;box-shadow:0 0 0 28px #ace7d012,0 0 0 57px #ace7d00d,0 0 0 87px #ace7d00a;display:grid;place-items:center;color:#b5f4d9;pointer-events:none}.art svg{width:110px;height:110px;stroke-width:.6}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.stat{text-align:left;padding:16px 18px;background:#fff;border-radius:14px;min-width:0}.stat[aria-pressed=true]{border-color:#25816a;background:#fafffc}.stat span{display:block}.stat .ico{display:grid;width:35px;height:35px;margin-bottom:10px}.num{font-size:31px;line-height:1.15;font-weight:800}.label{font-size:14px;color:var(--muted);margin-top:4px}.amber{background:#fff1d3;color:#885400}.red{background:#ffe7e3;color:#a83a36}.blue{background:#e7efff;color:#335893}.notice{background:#e1f1e8;border:1px solid #cbe3d5;border-radius:12px;margin:18px 0;padding:14px 17px;display:flex;justify-content:space-between;align-items:center;gap:12px}.notice p,.muted{color:var(--muted);font-size:14px}.register{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden}.registerhead{padding:22px 20px 16px}.registerhead h2{font-size:23px;letter-spacing:-.03em}.tools{padding:0 20px 17px;justify-content:flex-start;flex-wrap:wrap}.tools input{width:min(310px,100%)}input,select,textarea{border:1px solid #cbd9d3;border-radius:8px;background:white;padding:10px 12px;color:var(--ink);min-width:0}select{appearance:none;padding-right:32px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%23132c29' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 10px center}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left}th,td{padding:13px 20px;border-top:1px solid #e8eeeb;white-space:nowrap}th{background:#f5f8f6;color:#48615a;font-size:14px}td{font-size:14px}td small{display:block;color:var(--muted);margin-top:3px;font-size:13px}.pill{padding:5px 9px;border-radius:20px;font-weight:700;background:#e3f4eb;color:#17644d}.pill.amber{background:#fff1d3;color:#885400}.pill.red{background:#ffe7e3;color:#a83a36}.empty{text-align:center;padding:34px 18px;white-space:normal}.empty p{margin:7px 0 14px}.rowbtn{padding:6px 10px}footer{padding:22px 0 30px;flex-wrap:wrap;color:var(--muted);font-size:13px}footer button{font-size:13px;padding:6px 10px}dialog{width:min(560px,calc(100% - 28px));max-height:90vh;overflow:auto;border:1px solid var(--line);border-radius:18px;color:var(--ink);padding:23px;box-shadow:0 16px 70px #082f3440}dialog::backdrop{background:#102b25a0}.dialoghead{margin-bottom:16px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:13px}.fields label{display:grid;gap:5px;font-weight:700;font-size:14px}.wide{grid-column:1/-1}.actions{margin-top:18px;flex-wrap:wrap}.danger{color:#a63b36}.formnote{margin-top:10px}.toast{position:fixed;bottom:18px;right:18px;background:#133e33;color:white;padding:13px 17px;border-radius:10px;z-index:3;max-width:90%}[hidden]{display:none!important}@media(max-width:760px){.shell{width:calc(100% - 30px)}.hero{padding:25px 20px}.art{opacity:.21;right:-165px}.stats{grid-template-columns:1fr 1fr}.notice,.registerhead{align-items:flex-start}.brand{font-size:16px}header .primary{font-size:14px;padding:8px}.tools input{width:100%}th,td{padding:11px 13px}}@media(max-width:440px){.fields{grid-template-columns:1fr}.notice{flex-wrap:wrap}.registerhead button{font-size:14px;padding:8px}}
+</style></head><body>
+<header><div class="shell"><div class="brand"><span class="logo" data-icon="shield"></span>Certifikatoverblik</div><button class="primary" id="add">＋ Nyt certifikat</button></div></header>
+<main class="shell">
+<section class="hero"><div class="art" data-icon="shield" aria-hidden="true"></div><div class="kicker">CERTIFIKATREGISTER</div><h1>Alle certifikater.<br>Ét overblik.</h1><p>Se hvad der er gyldigt, hvad der udløber, og hvem der skal planlægge fornyelsen.</p></section>
+<section class="stats" id="stats" aria-label="Statusoverblik"></section>
+<section class="notice"><div><strong id="headline"></strong><p id="notice"></p></div><button id="settings">Varsler og kalender</button></section>
+<section class="register"><div class="registerhead"><div><h2>Certifikater</h2><p class="muted" id="count"></p></div><button id="backup">Eksportér backup</button></div>
+<div class="tools"><input id="search" type="search" placeholder="Søg navn, ansvarlig eller nummer" aria-label="Søg i certifikater"><select id="filter" aria-label="Filtrér status"><option value="all">Alle statusser</option><option value="valid">Gyldige</option><option value="soon">Forny snart</option><option value="expired">Udløbne</option></select><select id="category" aria-label="Filtrér kategori"><option value="">Alle kategorier</option></select></div>
+<div class="tablewrap"><table><thead><tr><th>Certifikat</th><th>Kategori</th><th>Ansvarlig</th><th>Udløbsdato</th><th>Status</th><th>Handling</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<footer><span>© MT3100T</span><span>Data gemmes i denne browser.</span><button id="restore">Importér backup</button><input id="importFile" type="file" accept=".json,application/json" hidden></footer></main>
+<dialog id="editor"><form id="entry"><div class="dialoghead"><h2 id="editTitle">Nyt certifikat</h2><button type="button" data-close="editor" aria-label="Luk">✕</button></div>
+<div class="fields"><label class="wide">Certifikatnavn<input name="name" required maxlength="140"></label><label>Kategori<input name="category" placeholder="Fx arbejdsmiljø" maxlength="80"></label><label>Ansvarlig eller indehaver<input name="owner" maxlength="120"></label><label>Udsteder<input name="issuer" maxlength="120"></label><label>Certifikatnummer<input name="number" maxlength="100"></label><label>Udstedelsesdato<input type="date" name="issued"></label><label>Udløbsdato<input type="date" name="expires"></label><label class="wide">Dokumentlink<input type="url" name="link" placeholder="https://…"></label><label class="wide">Vedhæft dokument<input type="file" id="attachment" accept=".pdf,.png,.jpg,.jpeg,.webp"><span id="fileInfo" class="muted">PDF eller billede, op til 10 MB.</span></label><label class="wide">Noter om fornyelse<textarea name="notes" rows="2" maxlength="1500"></textarea></label></div>
+<p class="muted formnote">Lad udløbsdatoen stå tom, hvis certifikatet er uden udløb.</p><p class="muted formnote" id="entryError" role="alert"></p><div class="actions"><button class="danger" id="remove" type="button" hidden>Slet</button><a id="openLink" target="_blank" rel="noopener noreferrer" hidden>Åbn dokumentlink</a><button type="button" id="openFile" hidden>Hent dokument</button><button class="primary" type="submit">Gem certifikat</button></div></form></dialog>
+<dialog id="preferences"><form id="prefs"><div class="dialoghead"><h2>Varsler og kalender</h2><button type="button" data-close="preferences" aria-label="Luk">✕</button></div><div class="fields"><label class="wide">Vis «Forny snart» så mange dage før udløb<input id="lead" type="number" min="1" max="365" required></label></div><p class="muted formnote">Kalenderfilen har påmindelser på den valgte frist, samt 30 og 7 dage før udløb, når datoerne ligger inden for fristen og endnu ikke er passeret. Kalenderfilen indeholder også en påmindelse på selve udløbsdagen. Importér filen i din kalender og slå kalenderens påmindelser til. Eksportér igen ved ændrede datoer.</p><div class="actions"><button type="button" id="calendar">Hent kalenderfil (.ics)</button><button type="submit" class="primary">Gem varsel</button></div></form></dialog><div class="toast" id="toast" role="status" hidden></div>
+<script>
+const $ = id => document.getElementById(id);
+const icons={shield:'<path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/>',stack:'<rect x="5" y="4" width="14" height="16" rx="2"/><path d="M9 9h6m-6 4h6m-6 4h3"/>',clock:'<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>',alert:'<circle cx="12" cy="12" r="8"/><path d="M12 8v5m0 3h.01"/>'};
+const icon = name => '<svg viewBox="0 0 24 24" aria-hidden="true">'+icons[name]+'</svg>';
+document.querySelectorAll('[data-icon]').forEach(el=>el.innerHTML=icon(el.dataset.icon));
+const statuses={all:['Alle certifikater','stack','blue'],valid:['Gyldige','shield',''],soon:['Forny snart','clock','amber'],expired:['Udløbne','alert','red']};
+const fields=['name','category','owner','issuer','number','issued','expires','link','notes'];
+const key='mt3100t-register';
+let lead=Number(localStorage.getItem(key+'-lead'))||90, records=[], editing=null, timer;
+const db=new Promise((resolve,reject)=>{
+ const req=indexedDB.open(key,1);
+ req.onupgradeneeded=()=>req.result.createObjectStore('records',{keyPath:'id'});
+ req.onsuccess=()=>resolve(req.result);
+ req.onerror=()=>reject(req.error);
+});
+async function storage(mode,fn){
+ const connection=await db;
+ return new Promise((resolve,reject)=>{
+  const tx=connection.transaction('records',mode);
+  const req=fn(tx.objectStore('records'));
+  tx.oncomplete=()=>resolve(req?.result);
+  tx.onabort=()=>reject(tx.error);
+ });
+}
+function toast(msg){$('toast').textContent=msg;$('toast').hidden=false;clearTimeout(timer);timer=setTimeout(()=>$('toast').hidden=true,5000);}
+const esc=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const today=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Oslo'}).format(new Date());
+const days=date=>Math.round((Date.parse(date)-Date.parse(today()))/86400000);
+const status=r=>!r.expires?'valid':days(r.expires)<0?'expired':days(r.expires)<=lead?'soon':'valid';
+const dateLabel=date=>new Intl.DateTimeFormat('da-DK',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(date));
+function render(){
+ const filter=$('filter').value, cat=$('category').value, query=$('search').value.trim().toLocaleLowerCase('da');
+ const cats=[...new Set(records.map(r=>r.category).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'da'));
+ $('category').innerHTML='<option value="">Alle kategorier</option>'+cats.map(c=>'<option>'+esc(c)+'</option>').join('');
+ $('category').value=cats.includes(cat)?cat:'';
+ const totals={all:records.length,valid:0,soon:0,expired:0};
+ records.forEach(r=>totals[status(r)]++);
+ $('stats').innerHTML=Object.entries(statuses).map(([k,[label,glyph,color]])=>'<button class="stat" data-filter="'+k+'" aria-pressed="'+(filter===k)+'"><span class="ico '+color+'">'+icon(glyph)+'</span><span class="num">'+totals[k]+'</span><span class="label">'+label+'</span></button>').join('');
+ $('headline').textContent=totals.expired||totals.soon?totals.expired+' udløbne · '+totals.soon+' til fornyelse':'Ingen certifikater kræver opfølgning';
+ $('notice').textContent='Varslingsperiode: '+lead+' dage før udløb.';
+ const rows=records.filter(r=>(filter==='all'||status(r)===filter)&&(!$('category').value||r.category===$('category').value)&&fields.some(f=>(r[f]||'').toLocaleLowerCase('da').includes(query))).sort((a,b)=>(a.expires||'9999').localeCompare(b.expires||'9999')||a.name.localeCompare(b.name,'da'));
+ $('count').textContent=rows.length+' af '+records.length+' certifikater';
+ $('rows').innerHTML=rows.map(r=>{
+  const s=status(r), d=days(r.expires);
+  const label={valid:'Gyldigt',soon:'Forny snart',expired:'Udløbet'}[s];
+  return '<tr><td><strong>'+esc(r.name)+'</strong><small>'+[r.issuer,r.number].filter(Boolean).map(esc).join(' · ')+'</small></td><td>'+esc(r.category||'—')+'</td><td>'+esc(r.owner||'—')+'</td><td>'+(r.expires?dateLabel(r.expires)+'<small>'+(d<0?Math.abs(d)+' dage siden':d===0?'Udløber i dag':d+' dage tilbage')+'</small>':'Uden udløb')+'</td><td><span class="pill '+statuses[s][2]+'">'+label+'</span></td><td><button class="rowbtn" data-edit="'+esc(r.id)+'" aria-label="Åbn '+esc(r.name)+'">Åbn</button></td></tr>';
+ }).join('')||'<tr><td class="empty" colspan="6"><strong>'+(records.length?'Ingen certifikater matcher':'Dit register er klar')+'</strong><p class="muted">'+(records.length?'Prøv en anden søgning eller et andet filter.':'Tilføj dit første certifikat for at se status og frister.')+'</p>'+(records.length?'':'<button class="primary" data-new>＋ Tilføj certifikat</button>')+'</td></tr>';
+}
+function edit(id){
+ editing=records.find(r=>r.id===id)||null;
+ $('entry').reset();
+ $('editTitle').textContent=editing?'Redigér certifikat':'Nyt certifikat';
+ $('entryError').textContent='';
+ for(const field of fields)$('entry').elements[field].value=editing?.[field]||'';
+ $('remove').hidden=!editing;$('openFile').hidden=!editing?.file;
+ const link=$('openLink');
+ link.hidden=!/^https?:\/\//i.test(editing?.link||'');
+ if(!link.hidden)link.href=editing.link;
+ $('fileInfo').textContent=editing?.fileName||'PDF eller billede, op til 10 MB.';
+ $('editor').showModal();
+}
+function download(file,name){const url=URL.createObjectURL(file);const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),30000);}
+$('add').onclick=()=>edit();
+$('search').oninput=render;$('filter').onchange=render;$('category').onchange=render;
+$('stats').onclick=e=>{const b=e.target.closest('[data-filter]');if(b){$('filter').value=b.dataset.filter;render();$('stats').querySelector('[data-filter="'+b.dataset.filter+'"]').focus();}};
+$('rows').onclick=e=>{const b=e.target.closest('button');if(b)edit(b.dataset.edit);};
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.close).close());
+$('openFile').onclick=()=>download(editing.file,editing.fileName);
+$('entry').onsubmit=async e=>{
+ e.preventDefault();
+ const values=Object.fromEntries(fields.map(f=>[f,$('entry').elements[f].value.trim()]));
+ const file=$('attachment').files[0];
+ if(!values.name|| (values.issued&&values.expires&&values.issued>values.expires)|| (values.link&&!/^https?:\/\//i.test(values.link))||file?.size>10*1024*1024){
+  $('entryError').textContent='Kontrollér navn, datoer, dokumentlink (http eller https) og filstørrelse (maks. 10 MB).';return;
+ }
+ const record={...values,id:editing?.id||Array.from(crypto.getRandomValues(new Uint8Array(16)),byte=>byte.toString(16).padStart(2,'0')).join(''),file:file||editing?.file||null,fileName:file?.name||editing?.fileName||''};
+ const submit=e.submitter;submit.disabled=true;
+ try{await storage('readwrite',s=>s.put(record));records=await storage('readonly',s=>s.getAll());$('editor').close();render();toast('Certifikatet er gemt.');}
+ catch{$('entryError').textContent='Certifikatet kunne ikke gemmes. Kontrollér browserens lagerplads.';}
+ finally{submit.disabled=false;}
+};
+$('remove').onclick=async()=>{if(!confirm('Slet certifikatet og det vedhæftede dokument?'))return;try{await storage('readwrite',s=>s.delete(editing.id));records=await storage('readonly',s=>s.getAll());$('editor').close();render();toast('Certifikatet er slettet.');}catch{toast('Certifikatet kunne ikke slettes.');}};
+$('settings').onclick=()=>{$('lead').value=lead;$('preferences').showModal();};
+$('prefs').onsubmit=e=>{e.preventDefault();try{localStorage.setItem(key+'-lead',$('lead').value);lead=Number($('lead').value);$('preferences').close();render();toast('Varslingsperioden er gemt.');}catch{toast('Varslingsperioden kunne ikke gemmes.');}};
+const compact=date=>date.replaceAll('-','');
+const shift=(date,n)=>new Date(Date.parse(date)+n*86400000).toISOString().slice(0,10);
+const icsText=text=>text.replace(/[\\;,]/g,c=>'\\'+c).replace(/\r\n|\r|\n/g,'\\n');
+function fold(line){
+ const encoder=new TextEncoder();
+ let output='', length=0;
+ for(const char of line){const bytes=encoder.encode(char).length;if(length+bytes>75){output+='\r\n ';length=1;}output+=char;length+=bytes;}
+ return output;
+}
+$('calendar').onclick=()=>{
+ if(!$('lead').reportValidity())return;
+ const active=records.filter(r=>r.expires&&days(r.expires)>=0), n=Number($('lead').value);
+ if(!active.length){toast('Der er ingen kommende udløbsdatoer at eksportere.');return;}
+ const stamp=new Date().toISOString().replace(/[-:]|\.\d{3}/g,'');
+ const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//MT3100T//Certifikatoverblik//DA','CALSCALE:GREGORIAN'];
+ for(const r of active){
+  lines.push('BEGIN:VEVENT','UID:'+r.id+'@mt3100t','DTSTAMP:'+stamp,'DTSTART;VALUE=DATE:'+compact(r.expires),'DTEND;VALUE=DATE:'+compact(shift(r.expires,1)),'SUMMARY:'+icsText('Udløb: '+r.name),'DESCRIPTION:'+icsText([r.owner,r.notes].filter(Boolean).join('\n')));
+  for(const d of [...new Set([n,30,7,0])].filter(d=>d<=n&&d<=days(r.expires))){
+   lines.push('BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+icsText('Planlæg fornyelse: '+r.name),'TRIGGER:-P'+d+'D','END:VALARM');
+  }
+  lines.push('END:VEVENT');
+ }
+ lines.push('END:VCALENDAR','');
+ download(new Blob([lines.map(fold).join('\r\n')],{type:'text/calendar;charset=utf-8'}),'certifikatfornyelser.ics');
+};
+function fileToData(file){return new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=()=>reject(reader.error);reader.readAsDataURL(file);});}
+$('backup').onclick=async()=>{try{
+ const data=await Promise.all(records.map(async r=>({...r,file:r.file?await fileToData(r.file):null})));
+ download(new Blob([JSON.stringify({version:1,records:data})],{type:'application/json'}),'certifikater-'+today()+'.json');
+}catch{toast('Backup kunne ikke eksporteres.');}};
+$('restore').onclick=()=>$('importFile').click();
+const isDate=s=>!s||(/^\d{4}-\d\d-\d\d$/.test(s)&&Number.isFinite(Date.parse(s))&&shift(s,0)===s);
+$('importFile').onchange=async e=>{
+ const file=e.target.files[0];e.target.value='';if(!file)return;
+ try{
+  const data=JSON.parse(await file.text());
+  if(data.version!==1||!Array.isArray(data.records))throw Error();
+  const known=new Set(records.map(r=>r.id));
+  const incoming=[];
+  for(const raw of data.records){
+   if(!raw||typeof raw.id!=='string'||!raw.id||fields.some(f=>typeof raw[f]!=='string')||!raw.name.trim()||!isDate(raw.issued)||!isDate(raw.expires))throw Error();
+   if(known.has(raw.id))continue;
+   known.add(raw.id);
+   const record={id:raw.id,...Object.fromEntries(fields.map(f=>[f,raw[f]])),file:null,fileName:''};
+   if(raw.file){if(typeof raw.file!=='string'||!raw.file.startsWith('data:'))throw Error();record.file=await (await fetch(raw.file)).blob();record.fileName=typeof raw.fileName==='string'?raw.fileName:'dokument';}
+   incoming.push(record);
+  }
+  await storage('readwrite',s=>incoming.forEach(r=>s.add(r)));
+  records=await storage('readonly',s=>s.getAll());render();toast(incoming.length+' certifikater importeret. Dubletter springes over.');
+ }catch{toast('Filen kunne ikke importeres. Vælg en JSON-backup fra registeret.');}
+};
+(async()=>{render();try{records=await storage('readonly',s=>s.getAll());render();}catch{toast('Browserens datalager kunne ikke åbnes.');}})();
+setInterval(()=>{if(!document.hidden)render();},60000);
+</script></body></html>
